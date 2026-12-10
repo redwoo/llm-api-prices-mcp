@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.redwoo/llm-api-prices",
+  "description": "Live official and relay prices for 485 LLM APIs, cost estimates and recent price changes.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://llmapiprice.com/mcp"
+    }
+  ]
+}
